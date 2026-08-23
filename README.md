@@ -37,7 +37,7 @@ Threadlight is intentionally conservative. It does **not** record every page, ru
 | Show transparent, evidence-linked local prompts | Claim external virality or predict outcomes about you |
 | Let you copy or download an export you control | Sell data or add advertising analytics |
 
-For publication copy, use the included hostable policy page in [`privacy-hosting/`](privacy-hosting/).
+For publication copy, use the hostable policy page inside the source archive’s `privacy-hosting/` directory.
 
 ## Install locally in Chrome
 
@@ -53,11 +53,11 @@ Upload that ZIP in the Chrome Web Store Developer Dashboard. The archive contain
 
 ### Option B — load unpacked for testing
 
-1. Download or clone this repository.
+1. Download `threadlight-chrome-extension-source-0.2.0.zip` from this repository and extract it.
 2. Open `chrome://extensions` in Chrome.
 3. Enable **Developer mode**.
 4. Select **Load unpacked**.
-5. Choose the [`extension/`](extension/) directory.
+5. Choose the extracted `extension/` directory.
 6. Pin Threadlight from Chrome’s extensions menu, then open the popup on a normal HTTPS page.
 
 ## Use the extension
@@ -111,7 +111,7 @@ docs/images/               Product-preview image used in this README
 Before submitting a listing, confirm that you have completed the following:
 
 - [ ] Upload `threadlight-chrome-extension-0.2.0.zip`, not the source folder.
-- [ ] Host `privacy-hosting/threadlight-privacy.html` at a stable public URL.
+- [ ] Extract the source archive and host `privacy-hosting/threadlight-privacy.html` at a stable public URL.
 - [ ] Replace the policy’s contact placeholder with a monitored support email or support URL.
 - [ ] Add the public privacy-policy URL to the Chrome Web Store listing.
 - [ ] Keep the listing language aligned with the extension’s local-only capture, export, and Limited Use disclosures.
