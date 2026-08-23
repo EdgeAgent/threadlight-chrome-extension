@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Threadlight</title>
+    <link rel="stylesheet" href="compact-popup.css" />
+  </head>
+  <body>
+    <main class="popup-app">
+      <header class="popup-header">
+        <div class="brand"><span class="brand-glyph" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>Threadlight</span></div>
+        <div class="search-shell"><label class="sr-only" for="nodeSearch">Search your local nodes</label><input id="nodeSearch" type="search" autocomplete="off" placeholder="Find a node, source, or topic…" /><button id="clearNodeSearch" type="button" aria-label="Clear node search" hidden>×</button><div id="nodeSearchResults" class="node-search-results" hidden></div></div>
+        <span class="privacy-pill">LOCAL-FIRST · YOU CHOOSE WHAT LEARNS</span>
+        <button id="captureCurrent" class="capture-button">Capture current page <b>+</b></button>
+      </header>
+      <section class="popup-layout">
+        <section class="node-stage">
+          <canvas id="popupBrainCanvas" aria-label="Interactive local knowledge graph"></canvas>
+          <div class="orbit-hint"><span>Drag to orbit</span><i></i><span>Scroll to zoom</span><i></i><span>Click a node</span></div>
+          <div id="popupEmpty" class="popup-empty"><span class="empty-orb"></span><h1>Start a local thread.</h1><p>Capture a page you care about, then watch its topics and sources become connected nodes.</p></div>
+          <div id="miniStats" class="mini-stats" aria-live="polite"></div>
+        </section>
+        <aside class="context-sidebar">
+          <section class="site-control"><p class="label">THIS SITE</p><strong id="activeHost">Checking page…</strong><label class="learn-toggle"><span>Learn on this site</span><input id="learnToggle" type="checkbox" /><i></i></label><small id="learningBoundary">Manual capture only</small></section>
+          <section class="selected-card"><p class="label">SELECTED NODE</p><div id="popupNodeDetail"><h2>Select a node</h2><p>Tap a connected node to see its local source and relationship context.</p></div></section>
+          <section class="talk-card"><div class="talk-heading"><div><p class="label">TALK TO YOUR BRAIN</p><h2>Ask your local graph.</h2></div><span>✦</span></div><form id="popupChatForm"><textarea id="popupQuestion" rows="2" placeholder="What connects my research on…"></textarea><button type="submit" aria-label="Ask the local graph">➜</button></form><div id="popupAnswer" class="popup-answer" aria-live="polite">Your answer will only use captured local sources.</div></section>
+        </aside>
+      </section>
+      <footer><span id="popupStatus" role="status">Threadlight stores your graph locally in this Chrome profile.</span><button id="exportForLlm" type="button">Copy / export for ChatGPT or Claude</button></footer>
+    </main>
+    <script type="module" src="popup-brain.js"></script>
+  </body>
+</html>
